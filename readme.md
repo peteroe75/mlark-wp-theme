@@ -1,6 +1,11 @@
 # No More Page Builders!
 Tested with PHP 8.3/ WP 7.0
 
+Update 12/14/2026 I need to check out Ipsum. I still use this skeleton theme but Ipsum seems to allow the header and footer applicability I was after? IDK. We shall see. MORE TESTING NEEDED.
+I will keep this updated for all 0 of you who care. I am happy to see WP take a direction that I saw as well. We are both alone but somehow coordinated efforts find a way? Maybe?
+
+(Ipsum is the default theme in wp 7.2 I just fired it up and it has my attention). That is the reason for this "update".
+
 ## MEADOWLARK IT SKELETON WP THEME
 
 ### What the theme does
