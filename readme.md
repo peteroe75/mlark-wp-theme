@@ -9,19 +9,17 @@ Tested with PHP 8.4/ WP 7.2
 
 ## MEADOWLARK IT SKELETON WP THEME
 
-It allows you to write HTML/CSS/JS into WordPress posts and pages. It defines a custom post type, out of the box containing a header/footer post that contains the HTML for the header/footer.
+It is a system to allow you to write HTML/CSS/JS into WordPress posts and pages as well as HEADER/ FOOTER parts. It defines a custom post type (CPT), out of the box containing a header/footer post that contains the HTML for the header/footer.
 
 It also contains a demo component and system for adding it to other posts/pages as either a rooted shortcode or editable object.
 
-Page/post content is saved on a per-item basis to the database. You simply paste the HTML into the native WordPress post/page editor and on the frontend it is rendered as written.
+Page/post content is saved on a per-item basis to the database. You simply write HTML/CSS/JS into the native WordPress post/page editor and on the front-end it is rendered as written.
 
-This allows LLM-based HTML/CSS/JS to be directly pasted into the editor. While this sounds primitive, you can establish agentic workflows to this modular setup very easily.
+Using the native WP Custom HTML block you can create very rich layouts and entire websites. With the help of LLM assisted HTML/CSS/JSS creation. Or you can use blocks, woohoo blocks.
 
-It keeps the entire frontend HTML codebase compartmentalized in the database (like page builders). Because this is WordPress, you get the vast existing ecosystem, but now the frontend can return to native primitive web languages.
+It keeps the entire front-end HTML codebase compartmentalized in the database (like page builders). Because this is WordPress, you get the vast existing ecosystem, but now the frontend can return to native primitive web languages.
 
-Agentic and normal AI mathematically will be able to use this model—and already are for my company—to write large complex frontend codebases in stable web languages, predictively and consistently.
-
-It also allows the old-hat web developers to build how they want in HTML/CSS/JS without the baggage of a builder or theme framework.
+Part of this approach can be seen as "risky", for if a rogue user is able to store code in your DB, then when you visit your site you will be running that code as a privileged user, potentially. There are some safetys in WP and this plugin that stop the worst "open door usecases" of this, it is an inherent feature/ flaw, depending on who you ask, this theme will return whatever is in the DB. So be careful what ends up in there! The same for every site!
 
 ## CREATE CHILD THEME BEFORE UPDATE, if you need too...
 
