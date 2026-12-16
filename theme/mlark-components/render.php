@@ -22,9 +22,9 @@ function meadowlark_component_by_role(string $role): string {
         'post_status'    => 'publish',
     ]);
 
-    if (!$posts) {
-        return '';
-    }
+    if (!$post || $post->post_status !== 'publish') {
+    return '';
+}
 
     return meadowlark_render_component_post($posts[0]);
 }
