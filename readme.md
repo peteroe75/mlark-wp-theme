@@ -1,4 +1,5 @@
 # In-House Open source Ai Assisted WP Skeleton Theme - by Meadowlark IT
+
 ### Current Version 2.1.2
 Tested with PHP 8.4/ WP 7.2
 
@@ -7,8 +8,6 @@ I have added a "CHILD-theme" file to this repo as use as reference for a minimal
 
 sha256 for live theme: 2356612e51c0ca61cb772fc615771d1610e59e7cc2fae51865e4147874d80464
 
-
-More notes AT END OF README
 
 ## MEADOWLARK IT SKELETON WP THEME
 
@@ -130,6 +129,14 @@ Return to primitives. It’s time.
 
 
 ---------------------------------------------
+
+Release Notes:
+
+2.1.2 (12-16-2026) 
+This is the first time you can update and install the theme using native WP facilities. It includes and update handler and style.css with web address of updates.
+Small changes made to increase security and comply with WP best practices. This project might never make it to WP repos, maybe that is for the best...
+THIS IS THE FIRST RELEASE NOTE
+
 
 Updates - 
 I am publishing notes here 
