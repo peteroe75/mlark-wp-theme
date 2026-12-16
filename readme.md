@@ -9,8 +9,6 @@ Tested with PHP 8.4/ WP 7.2
 
 ## MEADOWLARK IT SKELETON WP THEME
 
-### What the theme does
-
 It allows you to write HTML/CSS/JS into WordPress posts and pages. It defines a custom post type, out of the box containing a header/footer post that contains the HTML for the header/footer.
 
 It also contains a demo component and system for adding it to other posts/pages as either a rooted shortcode or editable object.
@@ -47,6 +45,7 @@ wp theme install meadowlark-skele-X.X.X-theme.zip --force
 ```
 
 ---
+### How To Use:
 
 ### The recommended structure of CSS
 
