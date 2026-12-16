@@ -116,8 +116,8 @@ The end product, if done well, is more stable and a better value for the client 
 Return to primitives. It’s time.
 
 ---
-
-![Hero screenshot](https://raw.githubusercontent.com/peteroe75/mlark-wp-theme/main/always-has-been.jpg)
+# If this Meme loads it means the server is online...
+![Hero screenshot](https://assets.meadowlarkit.dev/skele-theme/always-has-been.jpg))
 
 
  This program is free software; you can redistribute it and/or modify
