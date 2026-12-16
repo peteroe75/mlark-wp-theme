@@ -8,7 +8,6 @@ function meadowlark_render_component_post(WP_Post $post): string {
     return $post->post_content;
 }
 
-
 /**
  * Render component by role (header, footer, section)
  */
@@ -22,9 +21,9 @@ function meadowlark_component_by_role(string $role): string {
         'post_status'    => 'publish',
     ]);
 
-    if (!$post || $post->post_status !== 'publish') {
-    return '';
-}
+    if (!$posts) {
+        return '';
+    }
 
     return meadowlark_render_component_post($posts[0]);
 }
@@ -36,7 +35,7 @@ function meadowlark_component_by_slug(string $slug): string {
 
     $post = get_page_by_path($slug, OBJECT, 'component');
 
-    if (!$post) {
+    if (!$post || $post->post_status !== 'publish') {
         return '';
     }
 
@@ -58,7 +57,6 @@ add_shortcode('component', function ($atts) {
 
     return meadowlark_component_by_slug($atts['slug']);
 });
-
 
 
 
