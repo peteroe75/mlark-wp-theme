@@ -1,5 +1,5 @@
 # In-House Open source Ai Assisted WP Skeleton Theme - by Meadowlark IT
-###Current Version 2.1.2
+### Current Version 2.1.2
 Tested with PHP 8.4/ WP 7.2
 
 Updates are now enabled! 12/16/2026 I am hosting them at the link in the style.css file.
