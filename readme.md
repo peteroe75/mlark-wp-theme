@@ -99,7 +99,7 @@ With that said, you can use LLMs to sort through mistakes and learn very quickly
 
 The idea of this theme is that once a site is set up, even a novice web person can get in and start making heavy changes without breaking anything—or at least quickly being able to fix it.
 
-**PHP IS NOT A FRONTEND LANGUAGE. REMEMBER, KIDDIES.**
+**PHP IS NOT A FRONTEND LANGUAGE. REMEMBER, KITTIES.**
 
 Other than that, copy and paste away—that’s the point. When the LLMs start choking, break it into smaller pieces like you should have done in the first place.
 
@@ -134,12 +134,11 @@ Return to primitives. It’s time.
 Updates - 
 I am publishing notes here 
 
-
 Update 12/14/2026 I need to check out Ipsum. I still use this skeleton theme but Ipsum seems to allow the header and footer applicability I was after? IDK. We shall see. MORE TESTING NEEDED.
 I will keep this updated for all 0 of you who care. I am happy to see WP take a direction that I saw as well. We are both alone but somehow coordinated efforts find a way? Maybe?
 
 Update 12/16/2026 I have reviewed Ipsum. If you would like a lesson in "what in actual WP theme" looks like. Look at Ipsum. If you need a bare metal theme this repo is stil a good way.
 Simply, this theme is for someone who likes the "old ways" of WP. I think. CPT and child themes. It is what I learned to build with years ago. I feel at this time I will continue to use my theme 
-for sites. But Ipsum is a good thing I will likely use it for my website because it is such a demonstration of what WP core has turned into. 
+for sites. But Ipsum is a good thing I will likely use it for my website because it is such a demonstration of what WP core has turned into. I am continuing to build this repo.
 
 
