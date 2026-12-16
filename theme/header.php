@@ -10,8 +10,9 @@
 
 </head>
 <body <?php body_class(); ?>>
+<?php wp_body_open(); ?>
 
-<header class="site-header">
+  <header class="site-header">
 <div class="mlark-wrap">
         <?php if (function_exists('meadowlark_component_by_role')) {
     echo meadowlark_component_by_role('header'); }
