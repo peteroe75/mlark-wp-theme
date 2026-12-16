@@ -6,7 +6,7 @@ Tested with PHP 8.4/ WP 7.2
 Updates are now enabled! 12/16/2026 I am hosting them at the link in the style.css file.
 I have added a "CHILD-theme" file to this repo as use as reference for a minimal child theme. 
 
-sha256 for live theme: 2356612e51c0ca61cb772fc615771d1610e59e7cc2fae51865e4147874d80464
+sha256 for live them 2.1.2: 2356612e51c0ca61cb772fc615771d1610e59e7cc2fae51865e4147874d80464
 
 
 ## MEADOWLARK IT SKELETON WP THEME
