@@ -36,7 +36,13 @@ wget https://assets.meadowlarkit.dev/skele-theme/meadowlark-skele-2.1.2-theme.zi
 echo "2356612e51c0ca61cb772fc615771d1610e59e7cc2fae51865e4147874d80464  meadowlark-skele-2.1-theme.zip" | sha256sum -c - && \
 wp theme install meadowlark-skele-2.1.2-theme.zip
 ```
+## Safe updates:
 
+```bash
+wget https://assets.meadowlarkit.dev/skele-theme/meadowlark-skele-X.X.X-theme.zip && \
+echo "SHA_FROM_ABOVE  meadowlark-skele-X.X.X-theme.zip" | sha256sum -c - && \
+wp theme install meadowlark-skele-X.X.X-theme.zip --force
+```
 
 ---
 
