@@ -3,7 +3,7 @@
 ### Current Version 2.1.2
 Tested with PHP 8.4/ WP 7.2 
 
-sha256 for live them 2.1.2: 2356612e51c0ca61cb772fc615771d1610e59e7cc2fae51865e4147874d80464 
+### sha256 for live theme 2.1.2: 2356612e51c0ca61cb772fc615771d1610e59e7cc2fae51865e4147874d80464 
 (For live zip only, not this repo)
 
 
