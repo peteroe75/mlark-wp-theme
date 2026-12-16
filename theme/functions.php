@@ -66,7 +66,49 @@ add_action('init', function () {
 });
 
 
+/**
+ * Meadowlark native theme updates.
+ */
+add_filter(
+    'update_themes_assets.meadowlarkit.dev',
+    function ($update, $theme_data, $theme_stylesheet) {
 
+        if ($theme_stylesheet !== get_template()) {
+            return $update;
+        }
+
+        $response = wp_remote_get(
+            'https://assets.meadowlarkit.dev/skele-theme/update.json',
+            ['timeout' => 10]
+        );
+
+        if (is_wp_error($response)) {
+            return $update;
+        }
+
+        if (wp_remote_retrieve_response_code($response) !== 200) {
+            return $update;
+        }
+
+        $data = json_decode(
+            wp_remote_retrieve_body($response),
+            true
+        );
+
+        if (empty($data['version']) || empty($data['package'])) {
+            return $update;
+        }
+
+        return [
+            'theme'   => $theme_stylesheet,
+            'version' => $data['version'],
+            'package' => $data['package'],
+            'url'     => $data['url'] ?? '',
+        ];
+    },
+    10,
+    3
+);
 
 
 
