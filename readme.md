@@ -1,7 +1,14 @@
-# No More Page Builders!
+# In-House Open source Ai Assisted WP Skeleton Theme - by Meadowlark IT
+###Current Version 2.1.2
 Tested with PHP 8.4/ WP 7.2
 
-UPDATES AT END OF README
+Updates are now enabled! 12/16/2026 I am hosting them at the link in the style.css file.
+I have added a "CHILD-theme" file to this repo as use as reference for a minimal child theme. 
+
+sha256 for live theme: 2356612e51c0ca61cb772fc615771d1610e59e7cc2fae51865e4147874d80464
+
+
+More notes AT END OF README
 
 ## MEADOWLARK IT SKELETON WP THEME
 
@@ -21,7 +28,12 @@ Agentic and normal AI mathematically will be able to use this model—and alread
 
 It also allows the old-hat web developers to build how they want in HTML/CSS/JS without the baggage of a builder or theme framework.
 
-# INSTALL VIDEO: https://youtu.be/qTST4AvZrDg
+
+
+# INSTALL COMMAND FROM WITHIN WP CLI: 
+
+### wp theme install https://assets.meadowlarkit.dev/skele-theme/meadowlark-skele-2.1.2-theme.zip
+
 
 ---
 
