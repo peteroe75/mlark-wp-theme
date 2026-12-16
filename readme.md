@@ -107,7 +107,7 @@ With that said, you can use LLMs to sort through mistakes and learn very quickly
 
 The idea of this theme is that once a site is set up, even a novice web person can get in and start making heavy changes without breaking anything—or at least quickly being able to fix it.
 
-**PHP IS NOT A FRONTEND LANGUAGE. REMEMBER, KITTIES.**
+**PHP IS NOT A FRONTEND LANGUAGE. REMEMBER, KITTIES. Make a child theme, expect to create "templates"**
 
 Other than that, copy and paste away—that’s the point. When the LLMs start choking, break it into smaller pieces like you should have done in the first place.
 
